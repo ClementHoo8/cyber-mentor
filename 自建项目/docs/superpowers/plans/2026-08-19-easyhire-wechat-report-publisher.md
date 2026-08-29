@@ -17,7 +17,7 @@
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/references/brand-and-copy-rules.md`
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/references/article-structure.md`
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/scripts/extract_report_data.py`
-- Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/scripts/capture_report_charts.js`
+- Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/scripts/capture_report_charts.js。          `
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/scripts/build_copy_page.py`
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/scripts/validate_package.py`
 - Create: `/Users/huzhiyou/.codex/skills/easyhire-wechat-report-publisher/tests/test_skill.py`
